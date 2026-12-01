@@ -1,0 +1,134 @@
+/* ===== ĐỊNH DẠNG CHUNG CHO TOÀN TRANG ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;  /* phông chữ nội dung */
+  font-size: 17px;                            /* cỡ chữ */
+  line-height: 1.6;                           /* khoảng cách giữa các dòng */
+  color: #2b2b2b;                             /* màu chữ */
+  background-color: #eef3f1;                  /* màu nền xanh sương nhẹ gợi không khí Đà Lạt */
+  margin: 0;                                  /* bỏ lề mặc định của trình duyệt */
+}
+
+/* ===== ĐẦU TRANG ===== */
+header {
+  background-color: #1f4d3a;                  /* xanh thông */
+  color: white;
+  text-align: center;                         /* căn giữa chữ */
+  padding: 30px 20px;                         /* khoảng đệm bên trong */
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 38px;
+  margin: 0 0 10px 0;
+}
+
+/* ===== MENU ===== */
+nav ul {
+  list-style-type: none;                      /* bỏ dấu chấm đầu dòng */
+  padding: 0;
+  margin: 20px 0 0 0;
+}
+
+nav li {
+  display: inline-block;                      /* cho các mục menu nằm trên một hàng */
+  margin: 5px 8px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;                      /* bỏ gạch chân */
+  padding: 6px 12px;
+  border: 1px solid #f2b8cb;                  /* viền hồng nhạt */
+  border-radius: 20px;                        /* bo tròn góc */
+}
+
+nav a:hover {
+  background-color: #f2b8cb;                  /* đổi màu khi rê chuột vào */
+  color: #1f4d3a;
+}
+
+/* ===== NỘI DUNG CHÍNH ===== */
+main {
+  max-width: 800px;                           /* giới hạn chiều rộng cho dễ đọc */
+  margin: 0 auto;                             /* căn khối ra giữa trang */
+  padding: 20px;
+  background-color: white;
+}
+
+section {
+  padding: 15px 0;
+  border-bottom: 1px solid #d5dedb;           /* đường kẻ ngăn cách các phần */
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1f4d3a;
+  border-left: 6px solid #d9608a;             /* vạch màu hồng hoa anh đào bên trái tiêu đề */
+  padding-left: 10px;
+}
+
+h3 {
+  color: #1f4d3a;
+}
+
+/* ===== HÌNH ẢNH ===== */
+img {
+  width: 100%;                                /* ảnh rộng bằng khung chứa */
+  max-width: 800px;
+  height: auto;                               /* giữ đúng tỉ lệ ảnh */
+  border-radius: 6px;
+}
+
+/* ===== LIÊN KẾT TRONG NỘI DUNG ===== */
+main a {
+  color: #b23a67;
+}
+
+/* ===== BẢNG LỊCH TRÌNH ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;                  /* gộp đường viền ô thành một nét */
+}
+
+th, td {
+  border: 1px solid #b9c7c2;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #1f4d3a;                  /* nền tiêu đề bảng */
+  color: white;
+}
+
+tr:nth-child(even) td {
+  background-color: #eef3f1;                  /* hàng chẵn có màu nền khác để dễ nhìn */
+}
+
+/* ===== BIỂU MẪU ===== */
+input, select, textarea {
+  font-size: 16px;
+  padding: 6px;
+  border: 1px solid #9fb3ac;
+  border-radius: 4px;
+}
+
+button {
+  font-size: 16px;
+  padding: 8px 18px;
+  background-color: #1f4d3a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #d9608a;
+}
+
+/* ===== CHÂN TRANG ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #1f4d3a;
+}
